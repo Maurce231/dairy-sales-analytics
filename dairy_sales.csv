@@ -1,0 +1,13 @@
+date,client,channel,product,flavor,size,quantity,unit_price,unit_cost,status
+2026-11-10,Client A,Retail,Panela Cheese,Plain,450g,2,80,45,Paid
+2026-11-10,North Market,Wholesale,Jocoque,Plain,250g,10,30,10,Receivable
+2026-11-11,Client B,Retail,Requeson,Plain,500g,2,80,18,Paid
+2026-11-12,Downtown Mini Mart,Wholesale,Panela Cheese,Jalapeno,450g,6,70,45,Receivable
+2026-11-13,Client C,Retail,Yogurt,Plain,1.5kg,2,90,35,Paid
+2026-11-14,Client D,Retail,Whole Milk,Plain,1L,6,17.5,15,Paid
+2026-11-15,South Cafe,Wholesale,Jocoque,Plain,1kg,3,120,35,Paid
+2026-11-16,Downtown Mini Mart,Wholesale,Panela Cheese,Sesame,450g,4,70,45,Receivable
+2026-11-17,Client E,Retail,Panela Cheese,Chipotle,450g,1,80,45,Waste
+2026-11-18,Client A,Retail,Jocoque,Plain,500g,3,80,18,Paid
+2026-11-19,North Market,Wholesale,Requeson,Plain,250g,8,30,10,Paid
+2026-11-20,Client F,Retail,Yogurt,Plain,1.5kg,1,90,35,Paid
